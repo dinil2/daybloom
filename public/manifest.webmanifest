@@ -1,0 +1,17 @@
+{
+  "name": "Daybloom",
+  "short_name": "Daybloom",
+  "description": "A calm, illustrated life planner where habits grow flowers in a living landscape.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EFF2EE",
+  "theme_color": "#2E6F52",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
